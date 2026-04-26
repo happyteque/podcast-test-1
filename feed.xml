@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Another tech podcast</title>
+    <description>Articles I found interesting</description>
+    <language>en</language>
+    <link>https://happyteque.github.io/podcast-test-1</link>
+    <itunes:author>gotofritz</itunes:author>
+    <itunes:owner>
+      <itunes:name>gotofritz</itunes:name>
+      <itunes:email>gotofritz@users.noreply.github.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://happyteque.github.io/podcast-test-1/artwork.png"/>
+    <item>
+      <title>AI chatbots know more about you than you realise | The Straits Times</title>
+      <description>Skip to main content&#xA;&#xA;The Straits Times&#xA;&#xA;This is Marcus Lim.&#xA;&#xA;Marcus asks AI chatbots various questions.&#xA;&#xA;I have a protein shake every morning but I&#39;m hungry by 10am. What else should I eat for breakfast?&#xA;&#xA;My boss keeps changing priorities and I never know what to expect.</description>
+      <pubDate>Sun, 26 Apr 2026 20:59:12 +0000</pubDate>
+      <enclosure url="https://happyteque.github.io/podcast-test-1/ai-chatbots-know-more-about-you-than-you-realise-the-straits-times.mp3" length="5436936" type="audio/mpeg"/>
+      <itunes:duration>22:39</itunes:duration>
+      <guid>https://happyteque.github.io/podcast-test-1/ai-chatbots-know-more-about-you-than-you-realise-the-straits-times.mp3</guid>
+    </item>
+    <item>
+      <title>MLX vs CoreML on Apple Silicon: A Practical Guide to Picking the Right Backend — and Why You Should Use Both</title>
+      <description>Ivan&#xA;&#xA;You’re building a speech feature on Apple Silicon. You have two backends. Pick the wrong one and your voice activity detection runs 50x slower than it should, INT4 quantization gives you worse performance than INT8, and a 332 MB model balloons to 1.7 GB at runtime.</description>
+      <pubDate>Sun, 26 Apr 2026 20:58:44 +0000</pubDate>
+      <enclosure url="https://happyteque.github.io/podcast-test-1/mlx-vs-coreml-on-apple-silicon-a-practical-guide-to-picking-the-right-backend-and-why-you-should-use-both.mp3" length="4155055" type="audio/mpeg"/>
+      <itunes:duration>17:19</itunes:duration>
+      <guid>https://happyteque.github.io/podcast-test-1/mlx-vs-coreml-on-apple-silicon-a-practical-guide-to-picking-the-right-backend-and-why-you-should-use-both.mp3</guid>
+    </item>
+  </channel>
+</rss>
