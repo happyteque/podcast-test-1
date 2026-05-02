@@ -1,0 +1,25 @@
+podcast:
+  title: "Another tech podcast"
+  description: "Articles I found interesting"
+  author: "gotofritz"
+  email: "gotofritz@users.noreply.github.com"
+  language: "en"
+  base_url: "https://happyteque.github.io/podcast-test-1"
+  image_url: "https://happyteque.github.io/podcast-test-1/artwork.png"
+
+tts:
+  provider: say       # future: elevenlabs, azure
+  voice: Kate
+  rate: 175           # words per minute
+
+output:
+  dir: /Users/fritz/work/podcast-test-1
+
+publish:
+  branch: main
+
+joplin:
+  api_url: "http://localhost:41184"
+  api_token: ""
+  tag_queued: "podcast:queued"
+  tag_published: "podcast:published"
